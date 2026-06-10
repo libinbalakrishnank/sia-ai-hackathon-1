@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background:#f6f8fb; color:#222; }
+.container { max-width:800px; margin:40px auto; background:white; padding:24px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.06); }
+textarea { width:100%; font-size:16px; padding:8px; border-radius:6px; border:1px solid #ccc; }
+.controls { margin-top:12px; }
+button { padding:10px 16px; font-size:16px; border-radius:6px; border:none; background:#2563eb; color:white; cursor:pointer; }
+pre { background:#0f172a; color:#e6eef8; padding:12px; border-radius:6px; overflow:auto; }
